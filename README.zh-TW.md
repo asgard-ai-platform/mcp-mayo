@@ -109,7 +109,7 @@ claude mcp add --transport stdio mayo -e MAYO_API_KEY=your_hrmlicense_token -- u
 
 Cursor 或任何相容 MCP 的 client：讓它以 `uvx mcp-mayo` 啟動，並在環境中提供 `MAYO_API_KEY`。
 
-## 工具清單 (33)
+## 工具（33）
 
 ### 語意化工具 — 5 (AI 優先使用)
 
